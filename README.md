@@ -2,6 +2,8 @@
 
 > *Carregue sua mochila, desvie dos boletos e chegue à universidade antes que o cansaço te vença.*
 
+> **Projeto acadêmico** desenvolvido em equipe na graduação em Ciência da Computação (UNINOVE), com Godot 4 e GDScript.
+
 ---
 
 ## 📖 Sobre o Jogo
